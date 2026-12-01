@@ -12,6 +12,8 @@ build/
 .tmp/
 logs/
 .vscode/.cache/
+# clangd/xmake 生成的机器相关文件，需本地重建（xmake project -k compile_commands）
+.vscode/compile_commands.json
 
 docs/maintainer/
 # accidental Windows device filename
