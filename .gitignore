@@ -9,6 +9,7 @@ scripts/start_opencode_job.ps1
 build/
 .xmake/
 .codex/
+.workbuddy/
 .tmp/
 logs/
 .vscode/.cache/
